@@ -1,7 +1,7 @@
 const root = document.getElementById("root");
 root.style.paddingTop = "30px"
 
-class Cicle {
+class Circle {
   constructor(radius) {
     this.radius = radius;
   }
@@ -35,12 +35,13 @@ class Cicle {
   }
 }
 
-const circle = new Cicle(10);
+const circle = new Circle(10);
 console.log("circle", circle);
 console.log("get diameter", circle.diameter);
 circle.diameter = 40;
 console.log("set diameter", circle.diameter);
 console.log("get radius", circle.radius);
+console.log("Circle.isCircle(circle)", Circle.isCircle(circle));
 
 
 class Marker {
